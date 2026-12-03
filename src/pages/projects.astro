@@ -59,20 +59,19 @@ const personal = [
     {
         id: "atlas",
         title: "Atlas",
-        associated: "Personal data lakehouse",
-        description: "A local-first data lakehouse that turns my scattered personal exports into structured, searchable data. Raw files land untouched, Python parsers normalize them into SQLite with full-text search, and curated, git-versioned records feed generated views for each AI tool. Search and summarization run on local models, and an explicit boundary rule decides what may ever reach a cloud model.",
-        technologies: ["Python", "SQLite FTS5", "Markdown", "Git", "llama.cpp", "Ollama"],
+        associated: "Personal data architecture",
+        description: "A private, local-first personal data architecture that turns scattered personal exports into canonical, git-versioned records, with generated views for each AI tool. Raw files land untouched. An explicit boundary rule decides what may be exported, and only sanitized exports reach authorized AI tools.",
+        technologies: [],
         outcome: "Taught me idempotency, lineage, and why AI shouldn't own the data",
         featured: true,
     },
     {
         id: "recon-demo",
         title: "Reconciliation demo",
-        associated: "Public proof-of-concept",
+        associated: "Proof-of-concept (code not yet public)",
         description: "The matching pattern from my work reconciliation engine, rebuilt from scratch on fake data so it's safe to publish: confidence-scored matching, duplicate detection, and four explicit states (confirmed, proposed, needs review, unmatched) instead of forcing a match. Synthetic transactions only — nothing here is the real code.",
         technologies: ["Python", "pytest", "stdlib only"],
         outcome: "39 tests passing, runnable by a stranger",
-        githubUrl: "https://github.com/jamesmnguyen704/recon-demo",
     },
     {
         id: "no-whey",
@@ -87,7 +86,7 @@ const personal = [
         id: "cinemetrics",
         title: "Cinemetrics",
         associated: "SavvyCoders capstone · still maintained",
-        description: "A movie, TV, and gaming discovery app built from scratch with no framework: native ES modules, a hand-rolled component layer, client-side routing, and an Express + MongoDB API over TMDB data. I've kept shipping to it since graduation, including security hardening for untrusted API text.",
+        description: "A movie, TV, and gaming discovery app built without a framework: native ES modules, a hand-rolled component layer, client-side routing, and an Express + MongoDB API over TMDB data. I've kept shipping to it since graduation, including security hardening for untrusted API text.",
         technologies: ["JavaScript", "Node.js", "Express", "MongoDB", "Navigo", "TMDB API"],
         outcome: "100+ commits, still shipping after graduation",
         githubUrl: savvyRepo,
@@ -114,9 +113,9 @@ const personal = [
         id: "local-ai-lab",
         title: "Local AI lab",
         associated: "Personal project",
-        description: "Image and language models running entirely on a 12 GB laptop GPU: LoRA training with checkpoint-by-checkpoint evaluation, a ComfyUI pipeline with face correction and 4x upscaling, and 30B-class language models on llama.cpp. Most of the work was measuring and fitting into memory, not picking models.",
-        technologies: ["ComfyUI", "SDXL", "kohya", "PyTorch", "llama.cpp", "Ollama"],
-        outcome: "Measured model quality instead of guessing",
+        description: "A learning project: experiments with image and language models on a 12 GB laptop GPU, including LoRA training with checkpoint evaluation and a ComfyUI image pipeline. The work so far is mostly measuring quality and fitting models into memory.",
+        technologies: ["ComfyUI", "SDXL", "kohya", "PyTorch"],
+        outcome: "Learning to measure model quality instead of guessing",
     },
 ];
 
@@ -241,7 +240,7 @@ const tripleten: TTProject[] = [
     },
 ];
 
-const description = "What James Nguyen has built: internal finance and operations systems, a personal data lakehouse, live web apps, a local AI lab, and 16 data science projects.";
+const description = "What James Nguyen has built: internal finance and operations systems, a personal data architecture, live web apps, local AI experiments, and 16 data science projects.";
 ---
 
 <Layout title="Projects" description={description}>
