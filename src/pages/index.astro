@@ -8,7 +8,7 @@ type Status = "In production" | "Evolving";
 const pillars = [
     { title: "Finance automation", body: "Accounting imports, reconciliation, and close support that validate before they act and stop when the evidence is weak." },
     { title: "Data pipelines", body: "Messy exports from accounting, banking, and project systems turned into one governed, queryable layer with clear ownership." },
-    { title: "AI workflows", body: "Claude Code agents, MCP tools, and local models, run with explicit handoffs, recorded decisions, and evidence checks." },
+    { title: "AI workflows", body: "Claude Code agents and MCP tools, run with explicit handoffs, recorded decisions, and evidence checks." },
 ];
 
 const workSystems: Array<{ title: string; description: string; stack: string; status: Status }> = [
@@ -53,9 +53,9 @@ const workSystems: Array<{ title: string; description: string; stack: string; st
 const featuredProjects = [
     {
         title: "Atlas",
-        associated: "Personal data lakehouse",
-        tagline: "Local-first pipeline that turns scattered personal exports into canonical, searchable data, with generated views for each AI tool. Nothing leaves my machine.",
-        stack: "Python · SQLite FTS5 · Markdown · local LLMs",
+        associated: "Personal data architecture",
+        tagline: "A private, local-first personal data architecture. Scattered personal exports become canonical records, with controlled, sanitized exports to authorized AI tools.",
+        stack: "Private · Local-first",
         href: "/projects#atlas",
         linkLabel: "Read more",
     },
@@ -70,7 +70,7 @@ const featuredProjects = [
     {
         title: "Cinemetrics",
         associated: "Live app · still maintained",
-        tagline: "Movie, TV, and gaming discovery app built from scratch: vanilla JS with a hand-rolled component layer and an Express API.",
+        tagline: "Movie, TV, and gaming discovery app built without a framework: vanilla JS with a hand-rolled component layer and an Express API.",
         stack: "JavaScript · Node · Express · MongoDB · TMDB",
         href: "https://capstonesavvycoders.netlify.app/",
         linkLabel: "View live",
@@ -89,7 +89,7 @@ const description = "James Nguyen: Finance & Operations Analyst and internal dev
         <p class="eyebrow">Finance &amp; Operations Analyst · Internal Developer</p>
         <h1>I build the systems finance and operations run on.</h1>
         <p class="description">
-            I'm James. I spent ten years in accounting and reconciliation, then learned data science and
+            I'm James. I came to software from accounting and business ownership, then learned data science and
             full-stack development. Now I build the internal tools a commercial solar and energy-storage
             contractor runs its back office on: data pipelines, QuickBooks automation, reconciliation,
             and AI agent workflows. I write down what breaks along the way.
