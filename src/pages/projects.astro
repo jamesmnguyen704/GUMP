@@ -1,56 +1,48 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import ProjectCard from '../components/ProjectCard.astro';
-import PipelineDiagram from '../components/PipelineDiagram.astro';
 import BrowserShot from '../components/BrowserShot.astro';
 
 const tripleTenRepo = "https://github.com/jamesmnguyen704/TripleTenProgram";
 const savvyRepo = "https://github.com/jamesmnguyen704/CapstoneSavvyCoders";
 
-// --- Work systems (Day & Night Solar). Private code, so concepts only: no company data. ---
+// --- Work, in general terms. No company details, designs or events. ---
 const systems = [
     {
-        title: "Operations data platform",
+        title: "Operations data",
         associated: "Work · sole developer",
-        description: "A Python + SQLite platform that consolidates accounting, banking, project, and procurement data into normalized tables, exception queues, and generated reports. A strict source-of-truth hierarchy keeps the accounting system authoritative; everything else is a derived, dated view.",
+        description: "Brings accounting, banking, and project data together so reports come from one place.",
         technologies: ["Python", "SQLite", "pandas", "openpyxl", "pytest"],
-        outcome: "One governed data layer instead of competing spreadsheets",
-        featured: true,
     },
     {
         title: "QuickBooks import automation",
         associated: "Work",
-        description: "Generates QuickBooks Enterprise import files instead of hand-keying transactions. Looks up what already exists, checks for duplicates, enforces field limits, validates sources, and fails closed. A person always performs the final import.",
-        technologies: ["Python", "QuickBooks Enterprise", "IIF", "pandas"],
-        outcome: "Repetitive entry replaced by validated, reviewable files",
+        description: "Prepares and checks import files instead of hand-keying. A person always does the final import.",
+        technologies: ["Python", "QuickBooks Enterprise", "pandas"],
     },
     {
-        title: "Reconciliation engine",
+        title: "Reconciliation",
         associated: "Work",
-        description: "Matches bank activity against accounting and project records using normalized identifiers and confidence scoring. Every record lands in an explicit state (confirmed, proposed, unmatched, or needs review) instead of being forced into a match.",
+        description: "Matches the bank to the books and sends anything unclear to a person.",
         technologies: ["Python", "pandas", "rule-based matching"],
-        outcome: "Surfaced an unlinked payment on its first run",
     },
     {
-        title: "Operator dashboards",
+        title: "Dashboards",
         associated: "Work",
-        description: "A warehouse health view, an agent-coordination dashboard, and an ownership board that shows every open item's owner and how long it's been waiting. All generated from the same pipeline, so they can't drift from each other the way one-off dashboards do.",
-        technologies: ["Python", "HTML", "scheduled pipeline"],
-        outcome: "One generated family of operator pages, not scattered one-offs",
+        description: "Shows who owns each open item and how long it's been waiting.",
+        technologies: ["Python", "HTML"],
     },
     {
-        title: "Document intelligence",
+        title: "Document extraction",
         associated: "Work",
-        description: "Reads incoming PDFs, including scanned ones. Uses OCR only when native text isn't enough, extracts structured fields into a review step, preserves existing data, and fails loudly instead of treating an unreadable file as empty.",
+        description: "Reads PDFs and scans, and puts the facts in front of a person to check.",
         technologies: ["Python", "PDF text extraction", "OCR"],
-        outcome: "Document data flows into review instead of retyping",
     },
     {
-        title: "AI agent workflow layer",
+        title: "AI-assisted workflows",
         associated: "Work · evolving",
-        description: "Specialized Claude Code agents with task handoffs, recorded decisions, and verification rules. A release gate and a growing automated test suite check every change before it ships, not just the parts that touch money. Started bigger; I cut it down to what actually earned its coordination cost.",
+        description: "AI agents with clear handoffs, recorded decisions, and tests before anything ships.",
         technologies: ["Claude Code", "MCP", "Python", "pytest"],
-        outcome: "Fewer agents, explicit handoffs, evidence before claims",
     },
 ];
 
@@ -69,7 +61,7 @@ const personal = [
         id: "recon-demo",
         title: "Reconciliation demo",
         associated: "Proof-of-concept (code not yet public)",
-        description: "The matching pattern from my work reconciliation engine, rebuilt from scratch on fake data so it's safe to publish: confidence-scored matching, duplicate detection, and four explicit states (confirmed, proposed, needs review, unmatched) instead of forcing a match. Synthetic transactions only — nothing here is the real code.",
+        description: "A bank reconciliation matcher written from scratch on made-up data: confidence-scored matching, duplicate detection, and four explicit states (confirmed, proposed, needs review, unmatched) instead of forcing a match. Every transaction in it is made up.",
         technologies: ["Python", "pytest", "stdlib only"],
         outcome: "39 tests passing, runnable by a stranger",
     },
@@ -254,13 +246,11 @@ const description = "What James Nguyen has built: internal finance and operation
     </section>
 
     <section class="projects-section">
-        <h2>Built at work <span class="badge">Day &amp; Night Solar</span></h2>
+        <h2>Built at work</h2>
         <p class="section-intro">
-            The internal systems a commercial solar and energy-storage contractor runs its back office on.
-            I'm the sole developer. The code is private, so these describe what each system does and how
-            it's designed, with no company data. The <a href="/blog#lessons" class="repo-link">lessons</a> go deeper.
+            I'm the sole developer. The code and the details are private, so this is only the kind of work I do.
+            The <a href="/blog#lessons" class="repo-link">lessons</a> say what I learned from it.
         </p>
-        <PipelineDiagram />
         <div class="projects-grid">
             {systems.map(p => <ProjectCard {...p} />)}
         </div>
@@ -383,16 +373,6 @@ const description = "What James Nguyen has built: internal finance and operation
         flex-wrap: wrap;
         align-items: center;
         gap: 0.75rem;
-    }
-    .badge {
-        font-size: 0.7rem;
-        letter-spacing: 0.1em;
-        text-transform: uppercase;
-        color: #3a5;
-        border: 1px solid #3a5;
-        padding: 0.15rem 0.5rem;
-        border-radius: 4px;
-        font-weight: 400;
     }
     .section-intro {
         color: #aaa;
