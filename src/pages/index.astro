@@ -11,40 +11,41 @@ const pillars = [
     { title: "AI workflows", body: "Claude Code agents and MCP tools, run with explicit handoffs, recorded decisions, and evidence checks." },
 ];
 
+// What I've built at work. No company data, events or system designs.
 const workSystems: Array<{ title: string; description: string; stack: string; status: Status }> = [
     {
-        title: "Operations data platform",
-        description: "Consolidates accounting, banking, project, and procurement data into normalized tables, exception queues, and generated reports, with a strict source-of-truth hierarchy so reports never compete with the books.",
+        title: "Operations data",
+        description: "Designed and built one place for accounting, banking, and project data, so reports come from the same numbers.",
         stack: "Python · SQLite · pandas · openpyxl",
         status: "In production",
     },
     {
         title: "QuickBooks import automation",
-        description: "Generates import files instead of hand-keying transactions. Checks for duplicates, enforces field limits, validates sources, and fails closed. A person always does the final import.",
-        stack: "Python · QuickBooks Enterprise · IIF",
+        description: "Replaced hand-keyed entry with import files that are checked for duplicates and errors. A person always does the final import.",
+        stack: "Python · QuickBooks Enterprise",
         status: "In production",
     },
     {
-        title: "Reconciliation engine",
-        description: "Matches bank activity to accounting and project records with normalized identifiers and confidence scoring. Unmatched and ambiguous items go to a review queue instead of being forced.",
+        title: "Reconciliation",
+        description: "Built a tool that matches the bank to the books, scores how sure each match is, and sends anything unclear to a person.",
         stack: "Python · pandas · rule-based matching",
         status: "In production",
     },
     {
-        title: "Operator dashboards",
-        description: "A warehouse health view, an agent-coordination dashboard, and an ownership board that shows every open item's owner and how long it's been waiting — generated from one pipeline instead of built one-off each time.",
-        stack: "Python · HTML · scheduled pipeline",
+        title: "Dashboards",
+        description: "Replaced one-off dashboards with a single set built from the same data, showing who owns each open item and how long it's been waiting.",
+        stack: "Python · HTML",
         status: "In production",
     },
     {
-        title: "Document intelligence",
-        description: "Reads incoming PDFs, uses OCR only when there's no usable text, extracts structured fields into a review step, and fails loudly instead of treating an unreadable file as blank.",
+        title: "Document extraction",
+        description: "Built a reader for PDFs and scans that puts the facts in front of a person to check, and speaks up when it can't read a file.",
         stack: "Python · PDF text extraction · OCR",
         status: "In production",
     },
     {
-        title: "AI agent workflow layer",
-        description: "Specialized Claude Code agents with task handoffs, recorded decisions, and verification rules, plus a growing automated test suite and a release gate that checks every change before it ships.",
+        title: "AI-assisted workflows",
+        description: "Set up AI agents with clear handoffs, recorded decisions, and tests before anything ships. Started bigger, then cut it down to what earned its keep.",
         stack: "Claude Code · MCP · Python · pytest",
         status: "Evolving",
     },
@@ -90,9 +91,8 @@ const description = "James Nguyen: Finance & Operations Analyst and internal dev
         <h1>I build the systems finance and operations run on.</h1>
         <p class="description">
             I'm James. I came to software from accounting and business ownership, then learned data science and
-            full-stack development. Now I build the internal tools a commercial solar and energy-storage
-            contractor runs its back office on: data pipelines, QuickBooks automation, reconciliation,
-            and AI agent workflows. I write down what breaks along the way.
+            full-stack development. Now I build internal tools for finance and operations: data pipelines,
+            QuickBooks automation, reconciliation, and AI agent workflows. I write down what breaks along the way.
         </p>
         <div class="hero-cta">
             <a href="/projects" class="cta-primary">See the work <span aria-hidden="true">&rarr;</span></a>
@@ -119,8 +119,8 @@ const description = "James Nguyen: Finance & Operations Analyst and internal dev
         <div class="section-head">
             <h2>What I've built at work</h2>
             <p class="section-sub">
-                Internal systems at Day &amp; Night Solar, where I'm the sole developer. The code is private,
-                so these describe what each system does, not company data.
+                I'm the sole developer. This is what I've built, in general terms. The code and the
+                company's details stay private.
             </p>
         </div>
         <ul class="systems-grid">

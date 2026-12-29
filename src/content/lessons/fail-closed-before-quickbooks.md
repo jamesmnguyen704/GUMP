@@ -10,7 +10,7 @@ rule: "A written rule is a request. A rule enforced on the output path is a gate
 
 I generate import files for our accounting software instead of typing transactions by hand. The software is strict. A stray end-of-file marker fails the import. A field one character too long fails it. An item that doesn't exist yet fails it.
 
-Every rule on my list came from a failed import. For a while those rules lived in a document I read before generating a file, and I still broke them. Duplicates were worse: a duplicate import *succeeds*, and then you spend the afternoon cleaning it up.
+Every rule on my list came from a failed import. For a while those rules lived in a document I read before generating a file, and I still broke them. Duplicates are worse: a duplicate import *succeeds*, so nothing warns you.
 
 My first instinct was to make the generator smart enough to handle every case. I changed the goal instead:
 
