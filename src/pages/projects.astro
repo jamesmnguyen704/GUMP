@@ -6,42 +6,48 @@ import BrowserShot from '../components/BrowserShot.astro';
 const tripleTenRepo = "https://github.com/jamesmnguyen704/TripleTenProgram";
 const savvyRepo = "https://github.com/jamesmnguyen704/CapstoneSavvyCoders";
 
-// --- Work, in general terms. No company details, designs or events. ---
+// --- Work: what I built and what came of it. No company data, events or system designs. ---
 const systems = [
     {
         title: "Operations data",
         associated: "Work · sole developer",
-        description: "Brings accounting, banking, and project data together so reports come from one place.",
+        description: "Designed and built one place for accounting, banking, and project data, so reports come from the same numbers.",
+        outcome: "One place to check, not many",
         technologies: ["Python", "SQLite", "pandas", "openpyxl", "pytest"],
     },
     {
         title: "QuickBooks import automation",
         associated: "Work",
-        description: "Prepares and checks import files instead of hand-keying. A person always does the final import.",
+        description: "Replaced hand-keyed entry with import files that are checked for duplicates and errors. A person always does the final import.",
+        outcome: "Repetitive entry replaced by files a person can review",
         technologies: ["Python", "QuickBooks Enterprise", "pandas"],
     },
     {
         title: "Reconciliation",
         associated: "Work",
-        description: "Matches the bank to the books and sends anything unclear to a person.",
+        description: "Built a tool that matches the bank to the books, scores how sure each match is, and sends anything unclear to a person.",
+        outcome: "Clear matches are automatic, and a person decides the rest",
         technologies: ["Python", "pandas", "rule-based matching"],
     },
     {
         title: "Dashboards",
         associated: "Work",
-        description: "Shows who owns each open item and how long it's been waiting.",
+        description: "Replaced one-off dashboards with a single set built from the same data, showing who owns each open item and how long it's been waiting.",
+        outcome: "Pages that can't drift apart",
         technologies: ["Python", "HTML"],
     },
     {
         title: "Document extraction",
         associated: "Work",
-        description: "Reads PDFs and scans, and puts the facts in front of a person to check.",
+        description: "Built a reader for PDFs and scans that puts the facts in front of a person to check, and speaks up when it can't read a file.",
+        outcome: "Review instead of retyping",
         technologies: ["Python", "PDF text extraction", "OCR"],
     },
     {
         title: "AI-assisted workflows",
         associated: "Work · evolving",
-        description: "AI agents with clear handoffs, recorded decisions, and tests before anything ships.",
+        description: "Set up AI agents with clear handoffs, recorded decisions, and tests before anything ships. Started bigger, then cut it down to what earned its keep.",
+        outcome: "Fewer agents, evidence before claims",
         technologies: ["Claude Code", "MCP", "Python", "pytest"],
     },
 ];
@@ -248,7 +254,7 @@ const description = "What James Nguyen has built: internal finance and operation
     <section class="projects-section">
         <h2>Built at work</h2>
         <p class="section-intro">
-            I'm the sole developer. The code and the details are private, so this is only the kind of work I do.
+            I'm the sole developer. This is what I've built, in general terms. The code and the company's details stay private.
             The <a href="/blog#lessons" class="repo-link">lessons</a> say what I learned from it.
         </p>
         <div class="projects-grid">
